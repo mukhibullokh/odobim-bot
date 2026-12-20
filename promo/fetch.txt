@@ -1,6 +1,2 @@
-new/n04_baraban.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/2e89fce4-ab05-4f9a-bf2e-18818295bbdc.mp4
-new/n05_pishiriq.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/6605a6bf-fe88-4e1c-9529-2af808785e35.mp4
-new/n06_qogirchoq.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/1240b947-f28d-41ca-97a9-2a316c5afdd1.mp4
-new/n07_taraq.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/36cc9ff1-fa4b-4193-81f7-39b3c998cc85.mp4
-new/n08_qaychi.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/64087fea-0a7b-4f4b-89ee-514797bb02cc.mp4
-new/n09_bobo.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/6ba9de04-e22a-4ddc-b591-24eaf7fe42e9.mp4
+new/n10_yostiq.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/9941fd3c-35ce-40c9-ae0b-d10b1f9615c1.mp4
+new/n11_mashina.mp4 https://d2ol7oe51mr4n9.cloudfront.net/user_3BU2MlPv3we8DCTjdMWqvmqHc6f/571e22fc-b4a7-4e8a-9543-bb791f30fec8.mp4
